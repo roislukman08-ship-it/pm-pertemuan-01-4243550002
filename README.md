@@ -1,5 +1,9 @@
 # Tugas Rutin 1: Setup Environment & Aplikasi Hello World Flutter
 
+Mata Kuliah Pemrograman Mobile, Program Studi Ilmu Komputer, Universitas Negeri Medan.
+
+(a) Identitas
+
 ## Identitas
 
 - Nama : Muhammad Rois Lukman Damanik
