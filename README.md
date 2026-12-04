@@ -1,7 +1,4 @@
-# hello_unimed
-
-Tugas Rutin 1 - Pemrograman Mobile 
-Setup Environment dan Aplikasi Hello World Flutter
+# Tugas Rutin 1: Setup Environment & Aplikasi Hello World Flutter
 
 ## Identitas
 
